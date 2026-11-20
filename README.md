@@ -63,11 +63,7 @@ Besides maintaining [data-profiler-mcp](https://github.com/haiiibin/data-profile
 
 <!-- Auto-updated daily by .github/workflows/update-readme.yml -->
 <!--RECENT_ACTIVITY:start-->
-- `2026-10-09` Opened PR in [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp)
-- `2026-10-09` Published release in [haiiibin/acb-tax-mcp](https://github.com/haiiibin/acb-tax-mcp)
-- `2026-10-09` Published release in [haiiibin/data-profiler-mcp](https://github.com/haiiibin/data-profiler-mcp)
-- `2026-10-09` Pushed 1 commit to [haiiibin/haiiibin](https://github.com/haiiibin/haiiibin)
-- `2026-10-09` Pushed 1 commit to [haiiibin/acb-tax-mcp](https://github.com/haiiibin/acb-tax-mcp)
+- Quiet week: nothing public to report
 <!--RECENT_ACTIVITY:end-->
 
 ## 🎓 Education & Certifications
