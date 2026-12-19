@@ -1,5 +1,7 @@
 # Allen Yu
 
+<a href="https://haiiibin.github.io/"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;pause=1100&amp;color=2A78D6&amp;width=560&amp;lines=Data+%26+AI+Analyst;I+build+AI+workflows+with+Codex+and+Claude+Code;Forecasting+%C2%B7+Optimization+%C2%B7+Machine+Learning" alt="Data &amp; AI Analyst. AI workflows, forecasting, optimization and machine learning." width="560"/></a>
+
 **Data & AI Analyst · UBC MBAN**
 
 I build open-source tools for data quality, financial research and video editing. I use Python, SQL and R for analysis, and Codex and Claude Code to build and test workflows.
