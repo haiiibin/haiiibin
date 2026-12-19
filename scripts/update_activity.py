@@ -13,6 +13,14 @@ USER = "haiiibin"
 START = "<!--RECENT_ACTIVITY:start-->"
 END = "<!--RECENT_ACTIVITY:end-->"
 MAX_ITEMS = 5
+# Keep the profile focused on the featured projects and public upstream work.
+PROJECTS = {
+    "haiiibin/data-profiler-mcp", "haiiibin/acb-tax-mcp",
+    "haiiibin/claude-multi-agent-investing", "haiiibin/vlog-pipeline",
+    "unit8co/darts", "coin-or/pulp", "alex2yang97/yahoo-finance-mcp",
+    "dgunning/edgartools", "statsmodels/statsmodels", "stefanoamorelli/sec-edgar-mcp",
+    "stefanoamorelli/sec-edgar-toolkit", "punkpeye/awesome-mcp-servers",
+}
 
 
 def fetch_events():
@@ -30,19 +38,28 @@ def fetch_events():
 
 # Lower rank = higher priority. Contributions and releases outrank bare pushes
 # so a day of portfolio commits cannot bury a merged PR or a release.
-RANK = {"PullRequestEvent": 0, "ReleaseEvent": 0, "CreateEvent": 1, "PushEvent": 2}
+RANK = {"PullRequestEvent": 0, "ReleaseEvent": 0, "IssueCommentEvent": 1, "CreateEvent": 1, "PushEvent": 2}
 
 
 def describe(event):
     repo = event["repo"]["name"]
+    if not event.get("public") or repo.lower() not in PROJECTS:
+        return None
     url = f"https://github.com/{repo}"
     date = datetime.strptime(event["created_at"], "%Y-%m-%dT%H:%M:%SZ").strftime("%Y-%m-%d")
     t = event["type"]
     p = event["payload"]
+    if t == "IssueCommentEvent" and p.get("action") == "created":
+        issue = p.get("issue", {})
+        number = issue.get("number")
+        comment = p.get("comment", {}).get("id")
+        if not isinstance(number, int) or not isinstance(comment, int):
+            return None
+        path = "pull" if "pull_request" in issue else "issues"
+        link = f"{url}/{path}/{number}#issuecomment-{comment}"
+        return date, f"- `{date}` Commented on [{repo}#{number}]({link})"
     if t == "PushEvent":
-        n = len(p.get("commits", [])) or 1
-        noun = "commit" if n == 1 else "commits"
-        return date, f"- `{date}` Pushed {n} {noun} to [{repo}]({url})"
+        return date, f"- `{date}` Updated [{repo}]({url})"
     if t == "CreateEvent" and p.get("ref_type") == "repository":
         return date, f"- `{date}` Created repository [{repo}]({url})"
     if t == "PullRequestEvent" and p.get("action") in ("opened", "closed"):
@@ -65,7 +82,7 @@ def main():
     candidates.sort(key=lambda c: (c[0], c[1]))
     lines = [c[2] for c in candidates[:MAX_ITEMS]]
     if not lines:
-        lines = ["- Quiet week: nothing public to report"]
+        lines = [f"[View public contributions](https://github.com/{USER}?tab=overview#contributions)"]
 
     readme = Path("README.md")
     text = readme.read_text(encoding="utf-8")
