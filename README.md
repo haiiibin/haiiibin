@@ -2,7 +2,7 @@
 
 **Data & AI Analyst · UBC MBAN**<br>I build open-source tools to check data, research investments and edit video.
 
-[Portfolio](https://haiiibin.github.io/) · [Writing](https://haiiibin.github.io/#writing) · [Field guide](https://haiiibin.github.io/#field-notes/list) · [LinkedIn](https://www.linkedin.com/in/haiiibin) · [Email](mailto:haibiny123@gmail.com)
+[Portfolio](https://haiiibin.github.io/) · [Interactive lab](https://haiiibin.github.io/lab/) · [Writing](https://haiiibin.github.io/#writing) · [Field guide](https://haiiibin.github.io/#field-notes/list) · [LinkedIn](https://www.linkedin.com/in/haiiibin) · [Email](mailto:haibiny123@gmail.com)
 
 > **[EdgarTools #2218](https://github.com/dgunning/edgartools/pull/2218) · Merged**<br>I added an MCP tool to reconcile 10-K revenue. The maintainer [tested it on 18 companies](https://github.com/dgunning/edgartools/pull/2218#pullrequestreview-6502623749).
 
@@ -10,9 +10,9 @@
 
 **[data-profiler-mcp](https://github.com/haiiibin/data-profiler-mcp)** · Why is the sales total C$305 too high?
 
-<a href="https://github.com/haiiibin/data-profiler-mcp/blob/5fac54456cd1e8593cf541e3ab4acfef4921dd4b/examples/sample.csv"><img src="./images/showcase/receipt.svg" width="100%" alt="Sales sample. A repeated C$305 order raised the total from C$3,218.74 to C$3,523.74."></a>
+<a href="https://haiiibin.github.io/writing/sales-cleanup/"><img src="./images/showcase/receipt.svg" width="100%" alt="Sales sample. A repeated C$305 order raised the total from C$3,218.74 to C$3,523.74."></a>
 
-The profiler flagged a duplicate. Lines 16 and 17 of the [sample CSV](https://github.com/haiiibin/data-profiler-mcp/blob/5fac54456cd1e8593cf541e3ab4acfef4921dd4b/examples/sample.csv) both list order `1015`.
+The profiler flagged a duplicate. Lines 16 and 17 of the [sample CSV](https://github.com/haiiibin/data-profiler-mcp/blob/5fac54456cd1e8593cf541e3ab4acfef4921dd4b/examples/sample.csv) both list order `1015`. [Try both fixes on the sample →](https://haiiibin.github.io/writing/sales-cleanup/)
 
 <details>
 <summary>How did the profiler catch it? (Demo)</summary>
@@ -38,7 +38,7 @@ The profiler compares every column. Both rows match exactly, so counting the ord
 
 The `/research` workflow records a pass. It asks each reviewer for the price or metric that would change their view. Bull and Bear argue each side separately. The tool never places trades.
 
-[Read the decision rules](https://github.com/haiiibin/claude-multi-agent-investing/blob/c53854705dba03989d6bea0b702f2262c7ca0b75/.claude/commands/research.md?plain=1#L30-L65)
+[Try the voting rules](https://haiiibin.github.io/lab/#agents) · [Read the decision rules](https://github.com/haiiibin/claude-multi-agent-investing/blob/c53854705dba03989d6bea0b702f2262c7ca0b75/.claude/commands/research.md?plain=1#L30-L65)
 
 </details>
 
@@ -49,7 +49,7 @@ The `/research` workflow records a pass. It asks each reviewer for the price or 
 
 In the [sample trades](https://github.com/haiiibin/acb-tax-mcp/blob/3408d1225505f76e0925b0a2fd689369d1a92a3b/examples/sample_trades.csv), the investor sells 40 BNS shares at a loss on April 10 and buys back 40 on April 25. The tool flags the full C$239.90 as a potential superficial loss.
 
-[Check the calculation](https://github.com/haiiibin/acb-tax-mcp/blob/3408d1225505f76e0925b0a2fd689369d1a92a3b/src/acb_tax_mcp/acb.py#L82-L185) · [Install from PyPI](https://pypi.org/project/acb-tax-mcp/)
+[Explore average cost](https://haiiibin.github.io/lab/#cost) · [Check the calculation](https://github.com/haiiibin/acb-tax-mcp/blob/3408d1225505f76e0925b0a2fd689369d1a92a3b/src/acb_tax_mcp/acb.py#L82-L185) · [Install from PyPI](https://pypi.org/project/acb-tax-mcp/)
 
 <a href="https://github.com/haiiibin/acb-tax-mcp/blob/main/docs/demo.gif"><img src="https://raw.githubusercontent.com/haiiibin/acb-tax-mcp/main/docs/demo.gif" width="700" alt="ACB Tax MCP demo"/></a>
 
@@ -64,7 +64,7 @@ I tested the simple composer with simulated clips of 12, 5 and 20 seconds. It ke
 
 `2.5s intro + 8s + 5s + 8s + 1.5s outro = 25s`
 
-[Read the timeline builder](https://github.com/haiiibin/vlog-pipeline/blob/f37c46297122858ad10fb95b1ade8cd3a8b059ad/src/compose.py#L12-L41)
+[Try the storyboard](https://haiiibin.github.io/lab/#cut) · [Read the timeline builder](https://github.com/haiiibin/vlog-pipeline/blob/f37c46297122858ad10fb95b1ade8cd3a8b059ad/src/compose.py#L12-L41)
 
 </details>
 
