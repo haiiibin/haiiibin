@@ -24,6 +24,7 @@ I build open-source tools for data quality, financial research and video editing
 
 ## Merged contributions
 
+- [EdgarTools #2218](https://github.com/dgunning/edgartools/pull/2218) adds `edgar_breakdown`, an MCP tool that checks revenue breakdowns against the consolidated total for each year in a company’s latest 10-K.
 - [Darts #3167](https://github.com/unit8co/darts/pull/3167) lets users set the minimum training length for short time series. Released in Darts 0.47.0.
 - [PuLP #936](https://github.com/coin-or/pulp/pull/936) exposes the CBC solver's random seed for reproducible optimization runs.
 - [yahoo-finance-mcp #17](https://github.com/Alex2Yang97/yahoo-finance-mcp/pull/17) normalizes US share-class symbols so tickers like `BRK.B` return data.
