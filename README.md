@@ -2,9 +2,9 @@
 
 **Data & AI Analyst · UBC MBAN**<br>I build open-source tools to check data, research investments and edit video.
 
-[Portfolio](https://haiiibin.github.io/) · [Interactive lab](https://haiiibin.github.io/lab/) · [Writing](https://haiiibin.github.io/#writing) · [Field guide](https://haiiibin.github.io/#field-notes/list) · [LinkedIn](https://www.linkedin.com/in/haiiibin) · [Email](mailto:haibiny123@gmail.com)
+[Portfolio](https://haiiibin.github.io/) · [Business tools](https://haiiibin.github.io/tools/) · [Interactive lab](https://haiiibin.github.io/lab/) · [Writing](https://haiiibin.github.io/#writing) · [Field guide](https://haiiibin.github.io/#field-notes/list) · [LinkedIn](https://www.linkedin.com/in/haiiibin) · [Email](mailto:haibiny123@gmail.com)
 
-> **[EdgarTools #2218](https://github.com/dgunning/edgartools/pull/2218) · Merged**<br>I added an MCP tool to reconcile 10-K revenue. The maintainer [tested it on 18 companies](https://github.com/dgunning/edgartools/pull/2218#pullrequestreview-6502623749).
+> **[EdgarTools #2218](https://github.com/dgunning/edgartools/pull/2218) · Merged**<br>I added an MCP tool to reconcile 10-K revenue. [Trace the $5.48B gap in Optum’s filing](https://haiiibin.github.io/writing/optum-revenue/). The maintainer [tested it on 18 companies](https://github.com/dgunning/edgartools/pull/2218#pullrequestreview-6502623749).
 
 ## Selected projects
 
@@ -12,7 +12,7 @@
 
 <a href="https://haiiibin.github.io/writing/sales-cleanup/"><img src="./images/showcase/receipt.svg" width="100%" alt="Sales sample. A repeated C$305 order raised the total from C$3,218.74 to C$3,523.74."></a>
 
-The profiler flagged a duplicate. Lines 16 and 17 of the [sample CSV](https://github.com/haiiibin/data-profiler-mcp/blob/5fac54456cd1e8593cf541e3ab4acfef4921dd4b/examples/sample.csv) both list order `1015`. [Try both fixes on the sample →](https://haiiibin.github.io/writing/sales-cleanup/)
+The profiler flagged a duplicate. Lines 16 and 17 of the [sample CSV](https://github.com/haiiibin/data-profiler-mcp/blob/5fac54456cd1e8593cf541e3ab4acfef4921dd4b/examples/sample.csv) both list order `1015`. [Try both fixes](https://haiiibin.github.io/writing/sales-cleanup/) · [Check your own CSV or Excel file locally →](https://haiiibin.github.io/tools/csv-health-check/)
 
 <details>
 <summary>How did the profiler catch it? (Demo)</summary>
